@@ -23,8 +23,9 @@
 
 
 3，Consumer调用remote接口 
-ClientContainer.Instance().setClient("local","127.0.0.1",9090);
-MessageSendExecutor executor = new MessageSendExecutor("local");
-Test test = executor.execute(Test.class); 
-User user = test.testObj("Yuezhi","Liu");
-
+``void public invoke(){``
+    ``ClientContainer.Instance().setClient("local","127.0.0.1",9090);``
+    ``MessageSendExecutor executor = new MessageSendExecutor("local");``
+    ``Test test = executor.execute(Test.class);``
+    ``User user = test.testObj("Yuezhi","Liu");``
+``}``
